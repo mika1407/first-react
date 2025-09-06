@@ -1,0 +1,154 @@
+body {
+  margin: 0; /* Lisää tämä */
+  padding: 0; /* Vaihda arvo nollaksi */
+  font-family: Inter, sans-serif; /* Muuta fontti */
+  background: #27292c;
+  color: white;
+}
+
+h1 {
+  margin-top: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between; /* Asettaa img:n vasemmalle ja h1:n oikealle */
+  align-items: center;
+  background: #27292c;
+  padding: 10px;
+  border-bottom: 2px solid #000000;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2em; /* Suurempi otsikko */
+  margin: 0;
+  text-align: center;
+  color: #61DAFB;
+}
+
+.header img {
+  vertical-align: middle;
+  cursor: pointer;
+  width: 55px;
+}
+
+.header nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px; /* Lisää väliä linkkien väliin */
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.header nav ul li {
+  display: inline; /* Näyttää listaelementit rivissä */
+  color: white;
+  font-size: 1.20em;
+}
+
+.header nav ul li a {
+  color: white; /* Muuttaa tekstin värin valkoiseksi */
+  text-decoration: none; /* Poistaa alleviivauksen */
+  font-size: 1.20em;
+
+}
+
+.main-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  background-image: url(./assets/react-logo-half.png);
+  background-repeat: no-repeat;
+  background-position-x: right;
+  background-position-y: bottom;
+}
+
+.main-container h1 {
+  font-size: 2em; /* Suurempi otsikko */
+}
+
+.facts-list {
+  margin-top: 26px;
+  max-width: 400px;
+}
+
+.facts-list li {
+  padding-block: 10px;
+  line-height: 19px;
+}
+
+.facts-list li::marker {
+  color: #61DAFB; 
+  font-size: 1.5em;
+}
+
+
+.video{
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  width: 500px;
+  height: 300px;
+  margin-left: 100px;
+  margin-top: 20px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Sijoittaa sisällön alareunaan */
+  align-items: center; /* Keskittää sisällön vaakasuunnassa */
+  height: 140px; /* Esimerkki: anna footerille jokin korkeus */
+  background-color: #0f0808;
+  padding: 10px;
+  border-top: 2px solid #ccc;
+  margin-top: 60px;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer a:hover {
+  color:darkgrey
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.about-page-container {
+  min-height: 100vh;
+  display: flex; /* Varmistaa, että sisältö on kohdistettu oikein */
+  flex-direction: column; /* Järjestää sisällön pystysuunnassa */
+  justify-content: flex-start; /* Aloittaa sisällön ylhäältä */
+  align-items: center;
+}
+
+.about-page-container p {
+  max-width: 600px; /* Rajoittaa tekstin leveyden */
+  line-height: 1.6; /* Parantaa luettavuutta */
+  margin: 20px; /* Lisää marginaalia tekstin ympärille */
+}
+
+.contact-page-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* Järjestää sisällön pystysuunnassa */
+  justify-content: flex-start; 
+  align-items: center; /* Kohdistaa sisällön keskelle */
+}
+
+.contact-page-container h1 {
+  font-size: 2em; /* Suurempi otsikko */
+  margin-top: 30px;
+}
